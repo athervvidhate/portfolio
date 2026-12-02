@@ -17,7 +17,7 @@ const projects = [
 ]
 const jobs = [
   ['CCC Intelligent Solutions', 'Applied AI Engineering Intern', 'Oct 2026 to present', 'Joined the applied AI engineering team in October 2026.'],
-  ['Keysight Technologies', 'Machine Learning Engineer Intern', 'Jun to Oct 2026', 'Built a demand anomaly detection pipeline that cut monthly analyst alerts by 88%, with 82% alert precision. Backtested forecast intervals and selected a method that improved coverage from 64.9% to 95.7%.'],
+  ['Keysight Technologies', 'Machine Learning Engineer Intern', 'Jun 2026 to present', 'Built a demand anomaly detection pipeline that cut monthly analyst alerts by 88%, with 82% alert precision. Backtested forecast intervals and selected a method that improved coverage from 64.9% to 95.7%.'],
   ['Intellinum', 'AI Research & Development Intern', 'Jan to Jun 2026', 'Built a six-agent pipeline with Redis Streams and Claude to generate enterprise pages and integrate Oracle Fusion SCM APIs. Added schema validation and a rules-based checker that routes issues to engineering, QA, or integration teams.'],
   ['Nexa Tax', 'Full-Stack Developer Intern', 'Aug 2025 to Jan 2026', 'Built a RAG pipeline that extracted 23 data categories from financial documents at 95% accuracy. Cut document processing time by 60% and shipped chatbot APIs with persistent sessions.'],
   ['smartQED', 'Software Engineer Intern', 'Apr to Aug 2025', 'Fine-tuned a diagnostic LLM on more than 200 technical reports, cutting root-cause resolution time by 40% across product support cases.'],
